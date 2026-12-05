@@ -41,7 +41,7 @@ Note: Peace and legal-policy topics do not naturally admit a mathematical statem
 - UN Office for Disarmament Affairs (UNODA): Biological Weapons Convention topic page (Chinese): https://www.unoda.org/zh/our-work/weapons-mass-destruction/biological-weapons/biological-weapons-convention
 - UN Office of Legal Affairs, Treaty Series (UN Legal AVL): BWC main page: https://legal.un.org/avl/ha/cpdpsbbtwd/cpdpsbbtwd.html
 - UN Treaty Collection: General Assembly resolution 2826(XXVI) and Convention text: https://www.un.org/zh/documents/treaty/A-RES-2826(XXVI)
-- Ministry of Foreign Affairs of the People Republic of China: introduction to the Biological Weapons Convention: https://www.fmprc.gov.cn/wjb_673085/zzjg_673183/jks_674633/zclc_674645/hwhsh_674653/200802/t20080229_7669102.shtml
+- Ministry of Foreign Affairs of the People's Republic of China: introduction to the Biological Weapons Convention: https://www.fmprc.gov.cn/wjb_673085/zzjg_673183/jks_674633/zclc_674645/hwhsh_674653/200802/t20080229_7669102.shtml
 - Nobel Foundation: 2026 Peace Prize announcement (for comparison against already-awarded directions): https://www.nobelprize.org/prizes/peace/2026/summary/
 
 ## 6. Repository structure
